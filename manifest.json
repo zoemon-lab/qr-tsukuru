@@ -1,0 +1,27 @@
+{
+  "name": "QRツクル｜URL・文章・Wi-FiのQRを作る",
+  "short_name": "QRツクル",
+  "description": "URL、文章、Wi-Fi、メール、電話、予定のQRコードを作れます。途中で別のサイトを通さないので、期限切れも広告もなく、ずっと使えます。作ったQRは自動で読みとりテスト。大きく映す、ポスターやカードで印刷、画像で保存ができます。Wi-Fi",
+  "id": "/qr-tsukuru/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#111827",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
